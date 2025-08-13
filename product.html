@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product — Luxora</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <!-- NAV same header -->
+  <header id="siteHeader" class="header">
+    <div class="header-inner">
+      <div class="logo">Luxora</div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#products" class="nav-link">Shop</a>
+      </nav>
+      <div class="header-actions">
+        <button id="cartToggleTop" class="cart-btn" aria-label="Open cart"><i class="fa-solid fa-cart-shopping"></i> <span id="cartCount2" class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="productDetailSection" class="product-detail-section">
+      <div class="container detail-grid">
+        <div id="detailImageWrap" class="detail-image-wrap">
+          <!-- image injected by JS -->
+        </div>
+        <div id="detailInfo" class="detail-info">
+          <!-- info injected by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CART PANEL (same as index, will be handled by script.js) -->
+  <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="icon-btn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <div>Total:</div>
+        <div class="cart-total" id="cartTotal">$0.00</div>
+      </div>
+      <div class="cart-actions">
+        <button id="clearCart" class="btn btn-ghost">Clear</button>
+        <button id="checkoutBtn" class="btn btn-primary">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script>
+    // Product page: read ?id= and request data will be handled inside script.js via initProductPage()
+    // No extra inline code needed here.
+  </script>
+</body>
+</html>
